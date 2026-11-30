@@ -1,0 +1,1 @@
+# validated request/response types
