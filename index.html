@@ -44,8 +44,15 @@
 
         #logs {
             width: 200px;
-            height: 530px;
+            height: 462px;
             resize: vertical;
+        }
+
+        #timer {
+            width: 200px;
+            height: 50px;
+            font-size: 24px;
+            text-align: center;
         }
 
         .controls {
@@ -82,6 +89,7 @@
     <div class="map-panel">
         <div class="map-sidebar">
             <input id="logs" type="text" placeholder="Simulation Logs" readonly/>
+            <input id="timer" placeholder="00:00:00" readonly/>
         </div>
         <div id="map"></div>
         <div class="map-sidebar">
